@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>プライバシーポリシー | Privacy Policy | Asterra</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* 配色はトークンで持ち、ダークはprefers-color-schemeで差し替える。
+       ダーク側はAsterraの夜空(Theme.swiftのbackgroundTop #3D4A73)を暗くした系統色で、
+       アプリから来た人が地続きに読めるようにしている。 */
+    :root {
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --fg-muted: #55575e;
+      --rule: #e0e0e0;
+      --note-bg: #f7f7f7;
+      --accent: #4a5da8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1e2540;
+        --fg: #e9ecf5;
+        --fg-muted: #a8b0c9;
+        --rule: #39426a;
+        --note-bg: #28315a;
+        --accent: #93a8f4;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.8;
+      padding: 24px;
+      max-width: 800px;
+      margin: auto;
+      background-color: var(--bg);
+      color: var(--fg);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      line-height: 1.5;
+      margin-bottom: 0.5em;
+    }
+    h2 {
+      font-size: 1.05rem;
+      color: var(--fg-muted);
+      font-weight: 600;
+      margin-top: 2.5em;
+      letter-spacing: 0.04em;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 2em;
+    }
+
+    /* 結論を最初に言い切る一文。アプリ内のPrivacyPolicyScreenと同じ構成。 */
+    .lead {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-top: 0.8em;
+    }
+
+    ul {
+      padding-left: 1.2em;
+    }
+    li {
+      margin-bottom: 0.8em;
+    }
+
+    hr {
+      margin: 48px 0;
+      border: none;
+      border-top: 1px solid var(--rule);
+    }
+
+    .note {
+      background: var(--note-bg);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+
+    .meta {
+      color: var(--fg-muted);
+      font-size: 0.95rem;
+    }
+
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <h1>プライバシーポリシー / Privacy Policy<br>Asterra</h1>
+
+  <!-- ================= 日本語 ================= -->
+
+  <h2>【日本語】</h2>
+
+  <p class="lead">Asterraはデータを収集しません。</p>
+
+  <ul>
+    <li>書いたことばはすべて、この端末のこのアプリの中だけに保存されます。アカウントもログインもクラウドもありません。</li>
+    <li>分析ツールも広告もトラッカーもありません。あなたのことばがどこかへ送られることはありません。</li>
+    <li>辞書の参照にはiOS内蔵の辞書を使い、端末の中で完結します。</li>
+    <li>就寝前リマインダーはローカル通知で、あなたのことばを含みません。</li>
+    <li>購入はApp Storeが処理します。Asterraがお支払い情報を受け取ったり保存したりすることはありません。</li>
+  </ul>
+
+  <h3>データの保持と削除</h3>
+  <p>あなたのデータは端末の中だけに保存されるため、私たちが保持したり、期間を管理したりすることはありません。Asterraを削除すれば、アプリが保存したデータも一緒に消えます。</p>
+  <p class="note">Asterraがデータを送信することはありませんが、iOSの標準バックアップ（iCloudバックアップ、またはパソコンへのバックアップ）を有効にしている場合、端末のバックアップにAsterraのデータが含まれます。これはiOSの機能によるもので、その取り扱いはAppleのプライバシーポリシーに従います。</p>
+
+  <h3>お子様のプライバシー</h3>
+  <p>Asterraは年齢にかかわらず、いかなる利用者からも個人情報を収集しません。したがって、お子様の個人情報を収集することもありません。</p>
+
+  <h3>改定について</h3>
+  <p class="meta">本ポリシーを変更する場合は、このページを更新します。<br>
+  制定日: 2026年7月31日</p>
+
+  <hr>
+
+  <!-- ================= English ================= -->
+
+  <h2>[English]</h2>
+
+  <p class="lead">Asterra collects no data.</p>
+
+  <ul>
+    <li>Everything you write is stored only in this app, on this device. There is no account, no sign-in, and no cloud.</li>
+    <li>No analytics, no ads, no trackers. Your words are never sent anywhere.</li>
+    <li>Dictionary lookups use the dictionaries built into iOS and stay on the device.</li>
+    <li>The bedtime reminder is a local notification and never contains your words.</li>
+    <li>Purchases are handled by the App Store. Asterra never receives or stores your payment details.</li>
+  </ul>
+
+  <h3>Data Retention and Deletion</h3>
+  <p>Your data is stored only on your device, so there is nothing for us to retain and no retention period for us to manage. Deleting Asterra also deletes the data the app has saved.</p>
+  <p class="note">Asterra never transmits your data. However, if you have iOS backups enabled (iCloud Backup, or a backup to your computer), your device backup will include Asterra's data. This is a feature of iOS, and its handling is governed by Apple's privacy policy.</p>
+
+  <h3>Children's Privacy</h3>
+  <p>Asterra collects no personal information from any user, regardless of age. It therefore collects no personal information from children.</p>
+
+  <h3>Policy Updates</h3>
+  <p class="meta">If this policy changes, this page will be updated.<br>
+  Effective date: July 31, 2026</p>
+
+</body>
+</html>
